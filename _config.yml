@@ -69,6 +69,13 @@ include:
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
+  - scripts
+  - _preview
+  - _review
+  - _original_snapshot
+  - AGENTS.md
+  - LOCAL_PREVIEW.md
+  - SOURCE_AND_CHANGES.md
   - vendor
   - .asset-cache
   - .bundle

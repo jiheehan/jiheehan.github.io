@@ -2,11 +2,15 @@ main:
   - title: "Home"
     url: /
 
+  - title: "Experience"
+    url: /experience/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "Publications"
+    url: /publications/
+
   - title: "About"
     url: /about/
 
-  - title: "GitHub"
-    url: "https://github.com/jiheehan"
-
-  - title: "LinkedIn"
-    url: "https://www.linkedin.com/in/jihee-han-410459212"
